@@ -6,21 +6,38 @@
  *           a31g22x from ABOV Semiconductor Co., Ltd..
  *
  * @version  V0.2
- * @date     24. January 2022
+ * @date     3. December 2026
  *
- * @note     Generated with SVDConv V2.85b 
+ * @note     Generated with SVDConv V2.87l 
  *           from CMSIS SVD File 'a31g22x.svd' Version 0.2,
  *
- * @par      ARM Limited (ARM) is supplying this software for use with Cortex-M
- *           processor based microcontroller, but can be equally used for other
- *           suitable processor architectures. This file can be freely distributed.
- *           Modifications to this file shall be clearly marked.
+ * @par      Copyright (c) 2026 ABOV Semiconductor Co., Ltd. All rights reserved.
  *           
- *           THIS SOFTWARE IS PROVIDED "AS IS". NO WARRANTIES, WHETHER EXPRESS, IMPLIED
- *           OR STATUTORY, INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF
- *           MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE APPLY TO THIS SOFTWARE.
- *           ARM SHALL NOT, IN ANY CIRCUMSTANCES, BE LIABLE FOR SPECIAL, INCIDENTAL, OR
- *           CONSEQUENTIAL DAMAGES, FOR ANY REASON WHATSOEVER. 
+ *           SPDX-License-Identifier: BSD-3-Clause
+ *           
+ *           Redistribution and use in source and binary forms, with or without
+ *           modification, are permitted provided that the following conditions are met:
+ *           1. Redistributions of source code must retain the above copyright notice,
+ *           this list of conditions and the following disclaimer.
+ *           2. Redistributions in binary form must reproduce the above copyright
+ *           notice, this list of conditions and the following disclaimer in the
+ *           documentation and/or other materials provided with the distribution.
+ *           3. Neither the name of the copyright holder nor the names of its
+ *           contributors may be used to endorse or promote products derived from
+ *           this software without specific prior written permission.
+ *           
+ *           THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ *           AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ *           IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ *           ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+ *           LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+ *           CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+ *           SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+ *           INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+ *           CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ *           ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ *           POSSIBILITY OF SUCH DAMAGE.
+ *           
  *
  *******************************************************************************************************/
 
