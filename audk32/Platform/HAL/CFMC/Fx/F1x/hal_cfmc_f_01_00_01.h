@@ -186,7 +186,7 @@ RAMFUNC static __inline void CFMC_Erase (volatile uint32_t un32PageAddr, CFMC_ER
     uint32_t un32EraseCmd;
     uint32_t un32SelectedFlash;
 
-#if (CONFIG_DEBUG == 1)
+#if (CONFIG_AUDK32_DEBUG == 1)
     CFMC_RD_PROTECT_CONFIG_t tRdProtectConfig;
 #endif
 
@@ -272,7 +272,7 @@ RAMFUNC static __inline void CFMC_Erase (volatile uint32_t un32PageAddr, CFMC_ER
         }
     } while(un32State);
 
-#if (CONFIG_DEBUG == 1)
+#if (CONFIG_AUDK32_DEBUG == 1)
     if ((*(uint32_t *)CFMC_SEUDO_RPROTR) == 0xFFFFFFFF)
     {
         tRdProtectConfig.eRdProtectLevel = CFMC_RD_PROTECT_LEVEL0;

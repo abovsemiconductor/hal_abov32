@@ -109,7 +109,7 @@ extern void Assert(char *file, uint32_t line);
 /**
  * @brief Assert, application needs to declare a custom assert function
  */
-#if (CONFIG_DEBUG == 1)
+#if (CONFIG_AUDK32_DEBUG == 1)
 #define HAL_ASSERT(cond)     ((cond) ? ((void)0) : Assert(__FILE__, __LINE__))
 #else
 #define HAL_ASSERT(cond)     ((void)(cond))

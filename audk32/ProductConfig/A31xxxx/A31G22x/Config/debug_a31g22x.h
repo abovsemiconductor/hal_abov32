@@ -17,7 +17,7 @@
 #define _DEBUG_A31G22X_H_
 
 /* Default Debug Configuration */
-#define CONFIG_DEBUG                     TARGET_BOARD_DEBUG_ENABLE
+#define CONFIG_AUDK32_DEBUG                     TARGET_BOARD_DEBUG_ENABLE
 #define CONFIG_DEBUG_SERIAL_FIFO         1
 #define APP_UART_BAUD                    38400
 #define DRIVER_PRIORITY_LOWEST           15

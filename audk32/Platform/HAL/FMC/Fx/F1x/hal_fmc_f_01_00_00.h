@@ -223,7 +223,7 @@ RAMFUNC static __inline HAL_ERR_e FMC_Erase (FMC_ID_e eFmcID, volatile uint32_t 
     uint32_t un32PageWordSize;
     uint32_t i;
 
-#if (CONFIG_DEBUG == 1)
+#if (CONFIG_AUDK32_DEBUG == 1)
     FMC_RD_PROTECT_CONFIG_t tRdProtectConfig;
 #endif
 
@@ -318,7 +318,7 @@ RAMFUNC static __inline HAL_ERR_e FMC_Erase (FMC_ID_e eFmcID, volatile uint32_t 
         }
     } while(un32State);
 
-#if (CONFIG_DEBUG == 1)
+#if (CONFIG_AUDK32_DEBUG == 1)
     if ((*(uint32_t *)CFMC_SEUDO_RPROTR) == 0xFFFFFFFF)
     {
         tRdProtectConfig.eRdProtectLevel = FMC_RD_PROTECT_LEVEL0;

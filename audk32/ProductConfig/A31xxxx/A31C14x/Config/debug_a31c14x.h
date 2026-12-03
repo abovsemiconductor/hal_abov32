@@ -17,12 +17,12 @@
 #define _DEBUG_A31C14X_H_
 
 /* Default Debug Configuration */
-#define CONFIG_DEBUG                     TARGET_BOARD_DEBUG_ENABLE
+#define CONFIG_AUDK32_DEBUG                     TARGET_BOARD_DEBUG_ENABLE
 #define CONFIG_DEBUG_SERIAL_FIFO         1
 #define APP_UART_BAUD                    38400
 #define DRIVER_PRIORITY_LOWEST           15
 
-#if (CONFIG_DEBUG == 1)
+#if (CONFIG_AUDK32_DEBUG == 1)
 #if ((TARGET_SERIAL_MODULE == BD_SERIAL_MODULE_NONE) || (TARGET_SERIAL_MODULE == BD_SERIAL_MODULE_USART))
 #undef CONFIG_HAL_USART
 #define CONFIG_HAL_USART  1

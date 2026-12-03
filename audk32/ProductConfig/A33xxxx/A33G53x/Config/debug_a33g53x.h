@@ -17,7 +17,7 @@
 #define _DEBUG_A33G52X_H_
 
 /* Default Debug Configuration */
-#define CONFIG_DEBUG                     TARGET_BOARD_DEBUG_ENABLE
+#define CONFIG_AUDK32_DEBUG                     TARGET_BOARD_DEBUG_ENABLE
 #define CONFIG_DEBUG_MODULE_UART         1
 #define CONFIG_DEBUG_MODULE_STR          "UART"
 #define CONFIG_DEBUG_SERIAL_FIFO         1
