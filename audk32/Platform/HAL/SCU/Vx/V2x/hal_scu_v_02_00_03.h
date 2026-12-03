@@ -6,6 +6,8 @@
  *
  * Copyright 2025 ABOV Semiconductor Co.,Ltd. All rights reserved.
  *
+ * SPDX-License-Identifier: BSD-3-Clause
+ *
  * This file is licensed under terms that are found in the LICENSE file
  * located at Document directory.
  * If this file is delivered or shared without applicable license terms,
