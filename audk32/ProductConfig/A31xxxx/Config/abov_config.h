@@ -25,12 +25,6 @@
 #ifndef ABOV_CONFIG_H
 #define ABOV_CONFIG_H
 
-#if defined(__ZEPHYR__)
-#define _RTE_
-#define AUDK32_FEATURE_HLL_SUPPORT
-#include "abov_config_zephyr_product.h"
-#endif
-
 /* Device list */
 #define SUBFAMILY_A31G11X 0x00010000
 #define SUBFAMILY_A31G12X 0x00020000
