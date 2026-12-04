@@ -39,7 +39,6 @@ changes to the HAL. These series are not yet supported in Zephyr.
 ```
 audk32/
   Framework/CMSIS/
-    Core/Include/        CMSIS Core headers (Arm, unmodified)
     Device/ABOV/         ABOV device system code (system_a31xxxx.[ch])
   Platform/HAL/          Peripheral drivers (ADC, I2C, SPI, UART, timers, ...)
     Include/             Public headers (hal_*.h, hll_*.h)
@@ -72,13 +71,11 @@ selection) lives in Zephyr itself, in `modules/abov32/CMakeLists.txt`, and
 selects the device from the Zephyr SoC Kconfig symbols. This repository
 contains no Zephyr-specific build code.
 
+The CMSIS Core headers are not part of this repository. The device headers
+use the ones provided by Zephyr.
+
 ## License
 
-The ABOV code in this repository is licensed under the BSD-3-Clause license.
-Each file carries an `SPDX-License-Identifier` tag, and the license texts are
+The code in this repository is licensed under the BSD-3-Clause license.
+Each file carries an `SPDX-License-Identifier` tag, and the license text is
 in [Document](Document) and in [LICENSE](LICENSE).
-
-Exceptions:
-
-* The CMSIS Core headers in `audk32/Framework/CMSIS/Core/Include` are
-  licensed under Apache-2.0 and are included unmodified.
