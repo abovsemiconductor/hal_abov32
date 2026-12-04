@@ -49,9 +49,6 @@ audk32/
     A31xxxx/ A33xxxx/ A34xxxx/
       Config/            Product line configuration (abov_config.h, ...)
       <series>/Config/   Device header, startup code, board and debug setup
-      <series>/SVD/      CMSIS-SVD description of the device
-                         (*.sfr: SFR description for Keil uVision, not used
-                         by Zephyr)
 Document/                License texts
 zephyr/
   module.yml             Zephyr module description
