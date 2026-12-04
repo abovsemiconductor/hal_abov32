@@ -122,16 +122,7 @@ typedef enum {
 #define __VTOR_PRESENT                 1            /*!< Set to 1 if CPU supports Vector Table Offset Register                 */
 /** @} */ /* End of group Configuration_of_CMSIS */
 
-#ifndef __ZEPHYR__
 #include "core_cm0plus.h"                           /*!< Cortex-M0PLUS processor and core peripherals                          */
-#else
-/* Zephyr already ships an ARM CMSIS-Core (modules/hal/cmsis_6); use that
- * one instead of this HAL's bundled copy so NVIC_EnableIRQ() and friends
- * aren't double-defined. It's still needed here (not just from soc.h)
- * because it must supply __I/__IO/__O before the register structs below.
- */
-#include <core_cm0plus.h>
-#endif /* !__ZEPHYR__ */
 #include "system_a31xxxx.h"                         /*!< A31xxxx System                                                        */
 
 
